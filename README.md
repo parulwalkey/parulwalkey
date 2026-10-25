@@ -260,10 +260,10 @@ Advanced Excel · VBA · Macros · PivotTables · SQL · Tableau · Power BI · 
 
 ## 🏅 Certifications
 
+* ✅ Certified Associate in Project Management (CAPM) — PMI
 * ✅ Lean Six Sigma Green Belt — CSSC
 * ✅ Google Project Management Professional Certificate
 * ✅ Google AI Essentials
-* 📚 Certified Associate in Project Management (CAPM) — In Progress
 * 📚 Oracle OCI AI Foundations Associate — In Progress
 
 ---
