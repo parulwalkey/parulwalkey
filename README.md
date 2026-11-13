@@ -114,7 +114,7 @@ Physical causes require operational validation. The pilot and controls are propo
 
 **Tools & Methods:** Excel · Lean Six Sigma · DMAIC · Pareto Analysis · Fishbone · Five Whys · FMEA · PDCA · Control Planning
 
-🔗 [View Portfolio Project](https://parulwalkey.github.io/resume/#lean-six-sigma-project)
+🔗 [View Live Case Study & Dashboard](https://supplier-quality-dmaic.vercel.app/)
 
 📄 [View Case Study PDF](https://parulwalkey.github.io/resume/assets/case-studies/Supplier_Quality_DMAIC_Case_Study.pdf)
 
