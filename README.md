@@ -89,6 +89,37 @@ The project also explores the broader AI system around the model, including **co
 
 ---
 
+### 📉 Lean Six Sigma Project — Supplier Quality & Manufacturing Downtime
+
+**Lean Six Sigma · DMAIC · Supplier Quality · Root Cause Analysis**
+
+An independent historical case study applying **Define, Measure, Analyze, Improve and Control (DMAIC)** to **6,145 supplier-quality records across 24 manufacturing plants** in a public 2013–2014 sample.
+
+The analysis uses **139,288 recorded downtime minutes** as the primary outcome and **56,010,955 reported defect quantity** as a supporting measure. Supplier IDs are preserved because supplier names are not unique, and duplicate-looking records remain in the baseline because the source has no unique event identifier.
+
+**Key findings**
+
+* **22 of 320 supplier IDs account for 80.2% of recorded downtime.** This is concentration in historical records, not an achieved reduction.
+* **Corrugate contributes 38.1% of downtime but only 3.9% of reported defect quantity**, showing why defect counts alone can suggest different priorities.
+* **Reddoit corrugate Bad Seams records carry 10,612 downtime minutes.** Springfield and Cincinnati account for 9,417 of those minutes, providing a focused investigation scope.
+
+**Analysis and proposed next steps**
+
+* Reconciled the baseline and developed Pareto analyses, monthly trends, and plant/material comparisons.
+* Developed a Fishbone diagram and Five Whys working chain as **unverified cause hypotheses**.
+* Built a preliminary FMEA with **illustrative analyst-assumed scores** and an impact–effort matrix.
+* Proposed a PDCA pilot at one Springfield line or receiving stream, followed by a control plan with measurement definitions, ownership, guardrails, and response rules.
+
+Physical causes require operational validation. The pilot and controls are proposed; **no downtime reduction, financial savings, or sustained improvement is claimed**. Contributions describe recorded burden, not exposure-adjusted defect rates.
+
+**Tools & Methods:** Excel · Lean Six Sigma · DMAIC · Pareto Analysis · Fishbone · Five Whys · FMEA · PDCA · Control Planning
+
+🔗 [View Portfolio Project](https://parulwalkey.github.io/resume/#lean-six-sigma-project)
+
+📄 [View Case Study PDF](https://parulwalkey.github.io/resume/assets/case-studies/Supplier_Quality_DMAIC_Case_Study.pdf)
+
+---
+
 ### 🏥 AnnieGuard — Health-Tech Venture
 
 **Project Management · Product Discovery · Customer Research**
@@ -227,7 +258,7 @@ Used structured project-management and product-discovery methods to coordinate e
 
 ### 📦 Supply Chain & Operations
 
-`Demand Planning` · `Production Planning` · `Inventory Management` · `MRP` · `Procurement Coordination` · `Supplier Management` · `Material Planning` · `Operational Excellence` · `Continuous Improvement`
+`Demand Planning` · `Production Planning` · `Inventory Management` · `MRP` · `Procurement Coordination` · `Supplier Management` · `Material Planning` · `Operational Excellence` · `Continuous Improvement` · `Lean Six Sigma` · `DMAIC` · `Root Cause Analysis` · `FMEA`
 
 **Tools:** SAP S/4HANA · Advanced Excel · Tableau · Power BI
 
