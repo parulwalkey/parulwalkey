@@ -132,7 +132,7 @@ Those insights helped reshape the concept toward a **B2B-oriented model** better
 
 My work included:
 
-* Conducting **30+ customer and stakeholder discovery interviews**
+* Conducting **20+ customer discovery interviews**
 * Translating stakeholder feedback into requirements and project priorities
 * Creating the Project Charter, WBS, RACI, and project schedule
 * Facilitating weekly sprint and project-status meetings
